@@ -1,8 +1,8 @@
 GIT
   remote: https://github.com/sparklemotion/sqlite3-ruby.git
-  revision: 4bf2ce766ea0648874bcf8b730d757f692aa75ab
+  revision: 3264d4704680432cb8d4d9140a4b273ee80a3d4d
   specs:
-    sqlite3 (2.8.0)
+    sqlite3 (2.8.1)
       mini_portile2 (~> 2.8.0)
 
 GEM
