@@ -50,4 +50,4 @@ group :development, :test do
   gem "rspec-rails", "~> 7.0"
 end
 
-gem "active_model_serializers", "~> 0.10.15"
+gem "active_model_serializers", "~> 0.10.16"
